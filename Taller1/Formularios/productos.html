@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO PRODUCTOS</title>
+    <link rel="stylesheet" href="css/stylesProductos.css">
+</head>
+<body>
+    <section>
+        <form class="form">
+            <div class="container">
+                <h2>Registro de Productos</h2>
+                <p>Complete la información del producto según los requisitos</p>
+                
+                <div class="form-columns">
+                    <div class="column left-column">
+                        <input type="text" name="nombre" placeholder="Nombre del producto" required>
+                        <input type="text" name="categoria" list="categorias" placeholder="Categoría del producto" required>
+                        <input type="text" name="codigo" placeholder="Código de barras/SKU" required>
+                        <input type="text" name="marca" placeholder="Marca" required>
+                        <input type="text" name="modelo" placeholder="Modelo/Referencia" required>
+                    </div>
+                    
+                    <div class="column right-column">
+                        <input type="number" name="precio" placeholder="Precio de venta" step="0.01" required>
+                        <input type="number" name="costo" placeholder="Costo unitario" step="0.01" required>
+                        <input type="number" name="stock" placeholder="Stock inicial" required>
+                        <input type="number" name="stockMinimo" placeholder="Stock mínimo" required>
+                        <input type="number" name="stockMaximo" placeholder="Stock máximo" required>
+                    </div>
+                </div>
+                
+                <div class="full-width">
+                    <textarea name="descripcion" placeholder="Descripción detallada del producto" rows="3"></textarea>
+                </div>
+                
+                <div class="form-columns">
+                    <div class="column left-column">
+                        <input type="text" name="proveedor" placeholder="Proveedor principal" required>
+                        <input type="text" name="unidadMedida" list="unidades" placeholder="Unidad de medida" required>
+                    </div>
+                    
+                    <div class="column right-column">
+                        <input type="text" name="ubicacion" placeholder="Ubicación en almacén" required>
+                        <input type="text" name="garantia" placeholder="Tiempo de garantía" required>
+                    </div>
+                </div>
+                
+                <div class="button-container">
+                    <button type="submit" class="register-btn">Registrar Producto</button>
+                </div>
+                
+                <datalist id="categorias">
+                    <option value="ELECTRÓNICA"></option>
+                    <option value="HOGAR"></option>
+                    <option value="ROPA"></option>
+                    <option value="ALIMENTOS"></option>
+                    <option value="LIMPIEZA"></option>
+                    <option value="DEPORTES"></option>
+                    <option value="JUGUETES"></option>
+                    <option value="LIBROS"></option>
+                    <option value="OFICINA"></option>
+                    <option value="OTROS"></option>
+                </datalist>
+                
+                <datalist id="unidades">
+                    <option value="UNIDAD"></option>
+                    <option value="KILOGRAMO"></option>
+                    <option value="LITRO"></option>
+                    <option value="METRO"></option>
+                    <option value="CAJA"></option>
+                    <option value="PAQUETE"></option>
+                    <option value="PAR"></option>
+                    <option value="DOCENA"></option>
+                </datalist>
+                
+            </div>
+        </form>
+    </section>
+</body>
+</html>

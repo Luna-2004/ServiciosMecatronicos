@@ -1,0 +1,294 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0e0e0 0%, #e0e0e0 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+section {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.form {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.container {
+    padding: 35px;
+}
+
+h2 {
+    color: #074a8f;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    text-align: center;
+    color: #2980b9;
+    margin-bottom: 25px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Contenedor de columnas */
+.form-columns {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.column {
+    flex: 1;
+    min-width: 400px;
+}
+
+/* Estilos para los campos de formulario */
+input, textarea, datalist {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #27ae60;
+    box-shadow: 0 0 0 3px #e0e0e0;
+    background-color: #fff;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Campos de precios con estilo especial */
+input[name="precio"], input[name="costo"] {
+    background-color: #ebeaea(0, 0, 0, 0.2);
+    font-weight: 600;
+}
+
+/* Campos de stock con estilo especial */
+input[name="stock"], input[name="stockMinimo"], input[name="stockMaximo"] {
+    background-color: #ebeaea(0, 0, 0, 0.2);
+    
+}
+
+/* Campo de texto completo */
+.full-width {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Botón de registro */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.register-btn {
+    background: linear-gradient(135deg, #074a8f 0%, #2980b9 100%);
+    color: white;
+    border: none;
+    padding: 18px 50px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(39, 174, 96, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.register-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px f0f8ff
+}
+
+.register-btn:active {
+    transform: translateY(0);
+}
+
+/* Estilo para los placeholders */
+::placeholder {
+    color: #95a5a6;
+    font-size: 14px;
+}
+
+/* Estilo para los datalist */
+datalist {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #bdc3c7;
+    border-radius: 0 0 5px 5px;
+    border-top: none;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+/* Efectos de validación */
+input:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown) {
+    border-color: #e74c3c;
+}
+
+input:valid:not(:placeholder-shown),
+textarea:valid:not(:placeholder-shown) {
+    border-color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .container {
+        padding: 25px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+    
+    .form-columns {
+        gap: 30px;
+    }
+    
+    .column {
+        min-width: 350px;
+    }
+}
+
+@media (max-width: 868px) {
+    section {
+        max-width: 95%;
+    }
+    
+    .form-columns {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .column {
+        min-width: 100%;
+    }
+    
+    input, textarea, datalist {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h2 {
+        font-size: 24px;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+    
+    .register-btn {
+        padding: 15px 40px;
+        font-size: 16px;
+        width: 100%;
+    }
+    
+    input, textarea, datalist {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(10px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@keyframes slideIn {
+    from { 
+        opacity: 0; 
+        transform: translateX(-20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateX(0); 
+    }
+}
+
+input, textarea {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* Animaciones para las columnas */
+.left-column input:nth-child(1) { animation-delay: 0.1s; }
+.left-column input:nth-child(2) { animation-delay: 0.2s; }
+.left-column input:nth-child(3) { animation-delay: 0.3s; }
+.left-column input:nth-child(4) { animation-delay: 0.4s; }
+.left-column input:nth-child(5) { animation-delay: 0.5s; }
+
+.right-column input:nth-child(1) { animation-delay: 0.6s; }
+.right-column input:nth-child(2) { animation-delay: 0.7s; }
+.right-column input:nth-child(3) { animation-delay: 0.8s; }
+.right-column input:nth-child(4) { animation-delay: 0.9s; }
+.right-column input:nth-child(5) { animation-delay: 1.0s; }
+
+.full-width textarea {
+    animation-delay: 1.1s;
+}
+
+/* Segunda fila de columnas */
+.form-columns:nth-of-type(2) .left-column input:nth-child(1) { animation-delay: 1.2s; }
+.form-columns:nth-of-type(2) .left-column input:nth-child(2) { animation-delay: 1.3s; }
+.form-columns:nth-of-type(2) .right-column input:nth-child(1) { animation-delay: 1.4s; }
+.form-columns:nth-of-type(2) .right-column input:nth-child(2) { animation-delay: 1.5s; }
+
+.register-btn {
+    animation: fadeIn 0.5s ease forwards;
+    animation-delay: 1.6s;
+}
+
+/* Efecto de enfoque suave */
+.form {
+    animation: slideIn 0.6s ease-out;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO PROVEEDORES</title>
+    <link rel="stylesheet" href="css/stylesProveedores.css">
+</head>
+<body>
+    <section>
+        <form class="form" id="registroProveedorForm">
+            <div class="container">
+                <h2>Registro de Proveedores</h2>
+                <p>Complete la información del proveedor según los requisitos</p>
+                
+                <div id="mensajeExito" class="mensaje-exito" style="display: none;">
+                    Proveedor registrado correctamente
+                </div>
+                
+                <div class="form-columns">
+                    <div class="column left-column">
+                        <input type="text" name="empresa" placeholder="Nombre de la empresa" required>
+                        <input type="text" name="representante" placeholder="Nombre del representante legal" required>
+                        <input type="text" name="tipoDocumento" list="documentos" placeholder="Tipo de documento" required>
+                        <input type="number" name="numeroDocumento" placeholder="Número de documento" required>
+                        <input type="email" name="email" placeholder="Correo electrónico corporativo" required>
+                        <input type="tel" name="telefono" placeholder="Teléfono de contacto" required>
+                        
+                        <div class="bank-row">
+                            <input type="text" name="banco" placeholder="Banco" required>
+                            <input type="text" name="cuentaBancaria" placeholder="Número de cuenta bancaria" required>
+                        </div>
+                        <textarea name="descripcion" placeholder="Descripción de la empresa y servicios ofrecidos" rows="4"></textarea>
+                    </div>
+                    
+                    <div class="column right-column">
+                        <input type="text" name="pais" placeholder="País de origen" required>
+                        <input type="text" name="ciudad" placeholder="Ciudad" required>
+                        <input type="text" name="direccion" placeholder="Dirección fiscal" required>
+                        <input type="text" name="sector" list="sectores" placeholder="Sector de negocio" required>
+                        <input type="text" name="productos" placeholder="Productos o servicios" required>
+                        <input type="number" name="experiencia" placeholder="Años de experiencia" required>
+                        
+                        <!-- Campos de seguridad añadidos -->
+                        <div class="security-container">
+                            <select name="PreguntaSeguridad" required class="select-gris">
+                                <option value="" disabled selected>Seleccione su pregunta de seguridad</option>
+                                <option value="color">¿Cuál es su color favorito?</option>
+                                <option value="comida">¿Cuál es su comida favorita?</option>
+                                <option value="mascota">¿Cuál es el nombre de su primera mascota?</option>
+                                <option value="ciudad">¿En qué ciudad nació su madre?</option>
+                                <option value="pelicula">¿Cuál es su película favorita?</option>
+                            </select>
+                        </div>
+                        
+                        <input type="text" name="RespuestaSeguridad" placeholder="Respuesta de seguridad" required>
+                        
+                        
+                    </div>
+                </div>
+                
+                <div class="button-container">
+                    <button type="submit" class="register-btn">Registrar Proveedor</button>
+                </div>
+                
+                <datalist id="documentos">
+                    <option value="NIT"></option>
+                    <option value="RUT"></option>
+                    <option value="CÉDULA"></option>
+                    <option value="PASAPORTE"></option>
+                    <option value="OTRO"></option>
+                </datalist>
+                
+                <datalist id="sectores">
+                    <option value="TECNOLOGÍA"></option>
+                    <option value="ALIMENTOS"></option>
+                    <option value="CONSTRUCCIÓN"></option>
+                    <option value="SALUD"></option>
+                    <option value="EDUCACIÓN"></option>
+                    <option value="TRANSPORTE"></option>
+                    <option value="TEXTIL"></option>
+                    <option value="QUÍMICO"></option>
+                    <option value="OTRO"></option>
+                </datalist>
+            </div>
+        </form>
+    </section>
+    
+    <script src="js/proveedores.js"></script>
+</body>
+</html>

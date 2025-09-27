@@ -1,0 +1,327 @@
+/* Estilos generales - Manteniendo tu estilo original */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #cdcfff 0%, #ffffff 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+section {
+    width: 100%;
+    max-width: 600px;
+}
+
+.form {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.container {
+    padding: 40px;
+}
+
+h2 {
+    color: #0857a5;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+p {
+    text-align: center;
+    color: #6e8ad8;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+/* Estilos para el tipo de usuario */
+.user-type-container {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+}
+
+.user-type-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 16px;
+}
+
+.user-type-options {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 15px;
+    color: #2c3e50;
+    transition: color 0.3s ease;
+}
+
+.radio-option input[type="radio"] {
+    display: none;
+}
+
+.radio-custom {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #95a5a6;
+    border-radius: 50%;
+    margin-right: 8px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom {
+    border-color: #3498db;
+    background-color: #3498db;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.radio-option:hover {
+    color: #3498db;
+}
+
+.radio-option:hover .radio-custom {
+    border-color: #3498db;
+}
+
+/* Estilos para los campos de formulario */
+input, select {
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 25px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 17px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+/* Select con fondo gris específico */
+.select-gris {
+    background-color: #f5f5f5 !important;
+    border-color: #dcdcdc !important;
+    color: #666666 !important;
+}
+
+.select-gris:focus {
+    background-color: #f0f0f0 !important;
+    border-color: #3498db !important;
+    color: #2c3e50 !important;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    background-color: #fff;
+}
+
+/* Estilos para el contenedor de contraseña con el ojo */
+.password-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.password-container input {
+    padding-right: 50px;
+    margin-bottom: 0;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #95a5a6;
+    transition: color 0.3s ease;
+    background: transparent;
+    border: none;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+}
+
+.password-toggle:hover {
+    color: #3498db;
+}
+
+.eye-icon {
+    fill: currentColor;
+    transition: fill 0.3s ease;
+    width: 24px;
+    height: 24px;
+}
+
+/* Estilo cuando la contraseña es visible */
+.password-toggle.active .eye-icon {
+    fill: #3498db;
+}
+
+/* Botón de login */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.login-btn {
+    background: linear-gradient(135deg, #0857a5 0%, #3498db 100%);
+    color: white;
+    border: none;
+    padding: 18px 50px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+    background: linear-gradient(135deg, #074a8f 0%, #2980b9 100%);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+/* Estilo para los placeholders */
+::placeholder {
+    color: #95a5a6;
+}
+
+/* Efectos de validación */
+input:invalid:not(:placeholder-shown) {
+    border-color: #e74c3c;
+}
+
+input:valid:not(:placeholder-shown) {
+    border-color: #2ecc71;
+}
+
+/* Enlace de registro */
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-link a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+    
+    input, select {
+        padding: 15px;
+        font-size: 16px;
+    }
+    
+    .user-type-options {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .login-btn {
+        padding: 15px 40px;
+        font-size: 18px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h2 {
+        font-size: 24px;
+    }
+    
+    p {
+        font-size: 18px;
+    }
+    
+    .user-type-container {
+        padding: 10px;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.user-type-container, input, select {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.user-type-container { animation-delay: 0.1s; }
+input:nth-of-type(1) { animation-delay: 0.2s; }
+select { animation-delay: 0.3s; }
+input:nth-of-type(2) { animation-delay: 0.4s; }
+.password-container { animation-delay: 0.5s; }
+
+.login-btn {
+    animation: fadeIn 0.5s ease forwards;
+    animation-delay: 0.6s;
+}
+
+.register-link {
+    animation: fadeIn 0.5s ease forwards;
+    animation-delay: 0.7s;
+}

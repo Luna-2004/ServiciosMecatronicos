@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO CLIENTES</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <section>
+        <form id="registroForm" class="form">
+            <div class="container">
+                <h2>Registro de Clientes</h2>
+                <p>Ingresar la información del cliente según las especificaciones</p>
+
+                <div id="mensajeExito" class="mensaje-exito" style="display: none;">
+                    Registro realizado correctamente
+                </div>
+                
+                <div class="form-columns">
+                    <div class="column left-column">
+                        <input type="text" name="Nombres" placeholder="Digite su nombre" required>
+                        <input type="text" name="Apellidos" placeholder="Digite su apellido" required>
+                        <input type="text" name="Documento" list="items" placeholder="Seleccione su tipo de documento" required>
+                        <input type="number" name="Ndocumento" placeholder="Digite su número de documento" required>
+                        <input type="email" name="Email" placeholder="Digite su correo electronico" required>
+                        
+
+                        <div class="security-container">
+                            <select name="PreguntaSeguridad" required>
+                                <option value="" disabled selected>Seleccione su pregunta de seguridad</option>
+                                <option value="color">¿Cuál es su color favorito?</option>
+                                <option value="comida">¿Cuál es su comida favorita?</option>
+                                <option value="mascota">¿Cuál es el nombre de su primera mascota?</option>
+                                <option value="ciudad">¿En qué ciudad nació su madre?</option>
+                                <option value="pelicula">¿Cuál es su película favorita?</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="column right-column">
+                        <input type="text" name="Ciudad" list="city" placeholder="Seleccione su ciudad" required>
+                        <input type="text" name="Direccion" placeholder="Digite su dirección" required>
+                        <input type="number" name="Celular" placeholder="Digite su celular" required>
+                        <input type="text" name="Usuario" placeholder="Digite su usuario" required>
+                        <div class="password-row">
+                            <input type="password" name="Password1" placeholder="Digite su Password" required>
+                            <input type="password" name="Password2" placeholder="Repita su Password" required>
+                        </div>
+                        <input type="text" name="RespuestaSeguridad" placeholder="Respuesta de seguridad" required>
+                    </div>
+                </div>
+                
+                <div class="button-container">
+                    <button type="submit" class="register-btn">Registrarse</button>
+                </div>
+                
+                <datalist id="items">
+                    <option value="CÉDULA DE CIUDADANIA"></option>
+                    <option value="TARJETA DE IDENTIDAD"></option>
+                    <option value="PASAPORTE"></option>
+                    <option value="CÉDULA DE EXTRANJERIA"></option>
+                    <option value="OTRO"></option>
+                </datalist>
+                
+                <datalist id="city">
+                    <option value="BOGOTÁ"></option>
+                    <option value="CARTÁGENA"></option>
+                    <option value="CALI"></option>
+                    <option value="BARRANQUILLA"></option>
+                    <option value="OTRO"></option>
+                </datalist>    
+                
+            </div>
+        </form>
+    </section>
+    
+    <script src="js/clientes.js"></script>
+</body>
+</html>

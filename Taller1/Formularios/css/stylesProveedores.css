@@ -1,0 +1,378 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0e0e0 0%, #e0e0e0 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+section {
+    width: 100%;
+    max-width: 1300px;
+}
+
+.form {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.container {
+    padding: 40px;
+}
+
+h2 {
+    color: #0857a5;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 34px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    text-align: center;
+    color: #0857a5;
+    margin-bottom: 35px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Mensaje de éxito */
+.mensaje-exito {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    font-size: 18px;
+    animation: slideIn 0.5s ease-in-out;
+    box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+}
+
+.mensaje-exito::before {
+    content: "✓";
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+/* Contenedor de columnas */
+.form-columns {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.column {
+    flex: 1;
+    min-width: 450px;
+}
+
+/* Estilos para los campos de formulario */
+input, textarea, select, datalist {
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #0857a5;
+    box-shadow: 0 0 0 3px rgba(8, 87, 165, 0.2);
+    background-color: #fff;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+/* Select con fondo gris específico */
+.select-gris {
+    background-color: #f5f5f5 !important;
+    border-color: #dcdcdc !important;
+    color: #666666 !important;
+}
+
+.select-gris:focus {
+    background-color: #f0f0f0 !important;
+    border-color: #0857a5 !important;
+    color: #2c3e50 !important;
+}
+
+/* Estilos específicos para el select de seguridad */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2395a5a6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 16px;
+    padding-right: 50px;
+}
+
+/* Contenedor de seguridad */
+.security-container {
+    margin-bottom: 25px;
+}
+
+.security-container select {
+    margin-bottom: 0;
+}
+
+/* Campo de respuesta de seguridad */
+input[name="RespuestaSeguridad"] {
+    background-color: #f8f9fa;
+    border-color: #e9ecef;
+}
+
+input[name="RespuestaSeguridad"]:focus {
+    background-color: #fff;
+    border-color: #0857a5;
+}
+
+/* Validación específica para campos de seguridad */
+select[name="PreguntaSeguridad"]:valid {
+    border-color: #27ae60;
+    background-color: #f0fff4;
+}
+
+input[name="RespuestaSeguridad"]:valid {
+    border-color: #27ae60;
+    background-color: #f0fff4;
+}
+
+/* Botón de registro */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.register-btn {
+    background: linear-gradient(135deg, #0857a5 0%, #3498db 100%);
+    color: white;
+    border: none;
+    padding: 20px 60px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(8, 87, 165, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.register-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(8, 87, 165, 0.4);
+    background: linear-gradient(135deg, #074a8f 0%, #2980b9 100%);
+}
+
+.register-btn:active {
+    transform: translateY(0);
+}
+
+/* Estilo para los placeholders */
+::placeholder {
+    color: #95a5a6;
+    font-size: 15px;
+}
+
+/* Placeholder específico para el select */
+select option[disabled]:first-child {
+    color: #95a5a6 !important;
+}
+
+/* Efectos de validación */
+input:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown),
+select:invalid {
+    border-color: #e74c3c;
+}
+
+input:valid:not(:placeholder-shown),
+textarea:valid:not(:placeholder-shown),
+select:valid {
+    border-color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .container {
+        padding: 30px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+    
+    .form-columns {
+        gap: 30px;
+    }
+    
+    .column {
+        min-width: 400px;
+    }
+}
+
+@media (max-width: 868px) {
+    section {
+        max-width: 95%;
+    }
+    
+    .form-columns {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .column {
+        min-width: 100%;
+    }
+    
+    input, textarea, select, datalist {
+        padding: 18px;
+        font-size: 16px;
+    }
+    
+    .security-container {
+        margin-bottom: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h2 {
+        font-size: 24px;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+    
+    .register-btn {
+        padding: 18px 40px;
+        font-size: 18px;
+        width: 100%;
+    }
+    
+    input, textarea, select, datalist {
+        padding: 15px;
+        font-size: 14px;
+    }
+    
+    .mensaje-exito {
+        padding: 12px 15px;
+        font-size: 16px;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(15px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@keyframes slideIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(-20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+input, textarea, select {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.bank-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.bank-row input {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+@media (max-width: 868px) {
+    .bank-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .bank-row input {
+        margin-bottom: 25px;
+    }
+    
+    .bank-row input:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* Actualizar animaciones para incluir todos los campos */
+.left-column input:nth-child(1) { animation-delay: 0.1s; }
+.left-column input:nth-child(2) { animation-delay: 0.2s; }
+.left-column input:nth-child(3) { animation-delay: 0.3s; }
+.left-column input:nth-child(4) { animation-delay: 0.4s; }
+.left-column input:nth-child(5) { animation-delay: 0.5s; }
+.left-column input:nth-child(6) { animation-delay: 0.6s; }
+.bank-row input:nth-child(1) { animation-delay: 0.7s; } 
+.bank-row input:nth-child(2) { animation-delay: 0.8s; } 
+
+.right-column input:nth-child(1) { animation-delay: 0.9s; }
+.right-column input:nth-child(2) { animation-delay: 1.0s; }
+.right-column input:nth-child(3) { animation-delay: 1.1s; }
+.right-column input:nth-child(4) { animation-delay: 1.2s; }
+.right-column input:nth-child(5) { animation-delay: 1.3s; }
+.right-column input:nth-child(6) { animation-delay: 1.4s; }
+.right-column select { animation-delay: 1.5s; }
+.right-column input:nth-child(8) { animation-delay: 1.6s; } /* Respuesta seguridad */
+.right-column textarea { animation-delay: 1.7s; }
+
+.register-btn {
+    animation: fadeIn 0.6s ease forwards;
+    animation-delay: 1.8s;
+}
